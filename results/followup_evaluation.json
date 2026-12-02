@@ -1,0 +1,5365 @@
+{
+  "k": 3,
+  "query_count": 28,
+  "summary": {
+    "TF-IDF": {
+      "hit_rate@3": 0.7142857142857143,
+      "mrr@3": 0.6964285714285714
+    },
+    "Sentence Transformers": {
+      "hit_rate@3": 1.0,
+      "mrr@3": 0.9821428571428571
+    },
+    "Hybrid (RRF)": {
+      "hit_rate@3": 0.8571428571428571,
+      "mrr@3": 0.7797619047619048
+    },
+    "TF-IDF (intent aliases)": {
+      "hit_rate@3": 0.8928571428571429,
+      "mrr@3": 0.8273809523809524
+    },
+    "Hybrid (RRF + intent aliases)": {
+      "hit_rate@3": 0.9285714285714286,
+      "mrr@3": 0.8571428571428571
+    },
+    "Sentence Transformers (sentence chunks)": {
+      "hit_rate@3": 1.0,
+      "mrr@3": 0.9642857142857143
+    },
+    "Model comparison (sentence-transformers/multi-qa-MiniLM-L6-dot-v1)": {
+      "hit_rate@3": 0.8928571428571429,
+      "mrr@3": 0.7797619047619048
+    },
+    "Cross-encoder reranker": {
+      "hit_rate@3": 0.9285714285714286,
+      "mrr@3": 0.9107142857142857
+    }
+  },
+  "details": {
+    "TF-IDF": [
+      {
+        "id": "Q01",
+        "query": "How do I reset my forgotten password?",
+        "relevant": [
+          "D01"
+        ],
+        "results": [
+          {
+            "id": "D01",
+            "score": 0.567817232748235
+          },
+          {
+            "id": "D05",
+            "score": 0.13475626838256602
+          },
+          {
+            "id": "D02",
+            "score": 0.12100075808781183
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q02",
+        "query": "Where can I change my password without signing out?",
+        "relevant": [
+          "D02"
+        ],
+        "results": [
+          {
+            "id": "D02",
+            "score": 0.45178171549174395
+          },
+          {
+            "id": "D01",
+            "score": 0.11453702371861642
+          },
+          {
+            "id": "D34",
+            "score": 0.09464168233643581
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q03",
+        "query": "Set up an authenticator app for sign in",
+        "relevant": [
+          "D03"
+        ],
+        "results": [
+          {
+            "id": "D03",
+            "score": 0.24816898929546022
+          },
+          {
+            "id": "D33",
+            "score": 0.0927146576493169
+          },
+          {
+            "id": "D11",
+            "score": 0.06041481183142224
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q04",
+        "query": "I lost access to my old mailbox and cannot log in",
+        "relevant": [
+          "D04"
+        ],
+        "results": [
+          {
+            "id": "D04",
+            "score": 0.27233830890940786
+          },
+          {
+            "id": "D18",
+            "score": 0.09885731049825988
+          },
+          {
+            "id": "D06",
+            "score": 0.0814935708514558
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q05",
+        "query": "My account is locked after too many login attempts",
+        "relevant": [
+          "D05"
+        ],
+        "results": [
+          {
+            "id": "D05",
+            "score": 0.2734861115725925
+          },
+          {
+            "id": "D06",
+            "score": 0.07127807106864345
+          },
+          {
+            "id": "D04",
+            "score": 0.06843499325855905
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q06",
+        "query": "Stop the plan from renewing next month",
+        "relevant": [
+          "D08"
+        ],
+        "results": [
+          {
+            "id": "D08",
+            "score": 0.3059487718593308
+          },
+          {
+            "id": "D01",
+            "score": 0.0
+          },
+          {
+            "id": "D02",
+            "score": 0.0
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q07",
+        "query": "I was billed twice for the same purchase",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D02",
+            "score": 0.16554393046223226
+          },
+          {
+            "id": "D01",
+            "score": 0.0
+          },
+          {
+            "id": "D03",
+            "score": 0.0
+          }
+        ],
+        "hit_rate@3": 0.0,
+        "mrr@3": 0.0
+      },
+      {
+        "id": "Q08",
+        "query": "Give a colleague permission to edit a workspace file",
+        "relevant": [
+          "D18",
+          "D14"
+        ],
+        "results": [
+          {
+            "id": "D25",
+            "score": 0.1972760653764199
+          },
+          {
+            "id": "D15",
+            "score": 0.10721614243295405
+          },
+          {
+            "id": "D13",
+            "score": 0.09137479769856226
+          }
+        ],
+        "hit_rate@3": 0.0,
+        "mrr@3": 0.0
+      },
+      {
+        "id": "Q09",
+        "query": "Bring back a file I accidentally removed",
+        "relevant": [
+          "D19"
+        ],
+        "results": [
+          {
+            "id": "D25",
+            "score": 0.2898066368236363
+          },
+          {
+            "id": "D26",
+            "score": 0.13059094395521928
+          },
+          {
+            "id": "D01",
+            "score": 0.0
+          }
+        ],
+        "hit_rate@3": 0.0,
+        "mrr@3": 0.0
+      },
+      {
+        "id": "Q10",
+        "query": "What is the maximum payload size allowed for a document upload?",
+        "relevant": [
+          "D26",
+          "D25"
+        ],
+        "results": [
+          {
+            "id": "D25",
+            "score": 0.21473266769395266
+          },
+          {
+            "id": "D19",
+            "score": 0.13726193042310628
+          },
+          {
+            "id": "D18",
+            "score": 0.11200208429646766
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q11",
+        "query": "Why does my API call return HTTP 429?",
+        "relevant": [
+          "D29"
+        ],
+        "results": [
+          {
+            "id": "D29",
+            "score": 0.16425412447830612
+          },
+          {
+            "id": "D27",
+            "score": 0.10425734737107856
+          },
+          {
+            "id": "D24",
+            "score": 0.08482485184713244
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q12",
+        "query": "Webhook callback gets retried repeatedly after timeout",
+        "relevant": [
+          "D32"
+        ],
+        "results": [
+          {
+            "id": "D31",
+            "score": 0.2859075210793244
+          },
+          {
+            "id": "D32",
+            "score": 0.21222466730124587
+          },
+          {
+            "id": "D01",
+            "score": 0.0
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 0.5
+      },
+      {
+        "id": "Q13",
+        "query": "Where do I find the receipt for accounting?",
+        "relevant": [
+          "D10"
+        ],
+        "results": [
+          {
+            "id": "D04",
+            "score": 0.15052137635067975
+          },
+          {
+            "id": "D01",
+            "score": 0.0
+          },
+          {
+            "id": "D02",
+            "score": 0.0
+          }
+        ],
+        "hit_rate@3": 0.0,
+        "mrr@3": 0.0
+      },
+      {
+        "id": "Q14",
+        "query": "My browser shows a stale version of the page",
+        "relevant": [
+          "D24",
+          "D23"
+        ],
+        "results": [
+          {
+            "id": "D24",
+            "score": 0.2704892984644756
+          },
+          {
+            "id": "D23",
+            "score": 0.20695864369060346
+          },
+          {
+            "id": "D22",
+            "score": 0.15754577607416992
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q15",
+        "query": "Change the local time shown on reports",
+        "relevant": [
+          "D33"
+        ],
+        "results": [
+          {
+            "id": "D33",
+            "score": 0.23357017543315947
+          },
+          {
+            "id": "D02",
+            "score": 0.10766544974586538
+          },
+          {
+            "id": "D34",
+            "score": 0.08902573354269047
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q16",
+        "query": "Revoke a leaked secret used by an integration",
+        "relevant": [
+          "D28"
+        ],
+        "results": [
+          {
+            "id": "D18",
+            "score": 0.09750313859631943
+          },
+          {
+            "id": "D31",
+            "score": 0.09633372874021053
+          },
+          {
+            "id": "D27",
+            "score": 0.09561204985162271
+          }
+        ],
+        "hit_rate@3": 0.0,
+        "mrr@3": 0.0
+      },
+      {
+        "id": "Q17",
+        "type": "targeted_paraphrase",
+        "query": "There are two transactions for one order on my card statement",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D11",
+            "score": 0.29633801598714965
+          },
+          {
+            "id": "D35",
+            "score": 0.13259241060130555
+          },
+          {
+            "id": "D01",
+            "score": 0.0
+          }
+        ],
+        "hit_rate@3": 0.0,
+        "mrr@3": 0.0
+      },
+      {
+        "id": "Q18",
+        "type": "targeted_paraphrase",
+        "query": "I think the same purchase was charged twice",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D02",
+            "score": 0.16554393046223226
+          },
+          {
+            "id": "D01",
+            "score": 0.0
+          },
+          {
+            "id": "D03",
+            "score": 0.0
+          }
+        ],
+        "hit_rate@3": 0.0,
+        "mrr@3": 0.0
+      },
+      {
+        "id": "Q19",
+        "type": "technical",
+        "query": "A duplicate payment authorization and settlement both appear",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D12",
+            "score": 0.3164663720755594
+          },
+          {
+            "id": "D11",
+            "score": 0.12892912673087054
+          },
+          {
+            "id": "D27",
+            "score": 0.06790135403466431
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q20",
+        "type": "targeted_paraphrase",
+        "query": "Let my coworker edit this file through a shared link",
+        "relevant": [
+          "D18"
+        ],
+        "results": [
+          {
+            "id": "D18",
+            "score": 0.2850770576426758
+          },
+          {
+            "id": "D25",
+            "score": 0.14618812586712396
+          },
+          {
+            "id": "D01",
+            "score": 0.09402629264575096
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q21",
+        "type": "targeted_paraphrase",
+        "query": "How can I grant a teammate editor access to a document?",
+        "relevant": [
+          "D18",
+          "D14"
+        ],
+        "results": [
+          {
+            "id": "D14",
+            "score": 0.1968259746719901
+          },
+          {
+            "id": "D18",
+            "score": 0.18224513218326535
+          },
+          {
+            "id": "D19",
+            "score": 0.11966793552810433
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q22",
+        "type": "paraphrase",
+        "query": "Add a new employee to our workspace",
+        "relevant": [
+          "D14"
+        ],
+        "results": [
+          {
+            "id": "D13",
+            "score": 0.16594871195595334
+          },
+          {
+            "id": "D11",
+            "score": 0.1618077736302495
+          },
+          {
+            "id": "D31",
+            "score": 0.0990736504699017
+          }
+        ],
+        "hit_rate@3": 0.0,
+        "mrr@3": 0.0
+      },
+      {
+        "id": "Q23",
+        "type": "nearby_intent",
+        "query": "Change a workspace user's permissions from viewer to editor",
+        "relevant": [
+          "D15"
+        ],
+        "results": [
+          {
+            "id": "D15",
+            "score": 0.29229253086119567
+          },
+          {
+            "id": "D02",
+            "score": 0.12099269929456453
+          },
+          {
+            "id": "D34",
+            "score": 0.10004568627571657
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q24",
+        "type": "technical",
+        "query": "My uploaded file exceeds the allowed size; what is the limit?",
+        "relevant": [
+          "D26",
+          "D25"
+        ],
+        "results": [
+          {
+            "id": "D25",
+            "score": 0.35638159501230743
+          },
+          {
+            "id": "D26",
+            "score": 0.11148577173438635
+          },
+          {
+            "id": "D29",
+            "score": 0.05986893819416017
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q25",
+        "type": "paraphrase",
+        "query": "I deleted a document by mistake; can I restore it?",
+        "relevant": [
+          "D19"
+        ],
+        "results": [
+          {
+            "id": "D19",
+            "score": 0.4927511095232784
+          },
+          {
+            "id": "D18",
+            "score": 0.09199863618701053
+          },
+          {
+            "id": "D20",
+            "score": 0.054756033190560015
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q26",
+        "type": "paraphrase",
+        "query": "I no longer have access to my company email but need my account",
+        "relevant": [
+          "D04"
+        ],
+        "results": [
+          {
+            "id": "D04",
+            "score": 0.3252732266355528
+          },
+          {
+            "id": "D06",
+            "score": 0.2239246861638588
+          },
+          {
+            "id": "D01",
+            "score": 0.13737558693154905
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q27",
+        "type": "technical",
+        "query": "My API requests keep returning HTTP 429",
+        "relevant": [
+          "D29"
+        ],
+        "results": [
+          {
+            "id": "D29",
+            "score": 0.35216734878281736
+          },
+          {
+            "id": "D27",
+            "score": 0.10425734737107856
+          },
+          {
+            "id": "D28",
+            "score": 0.07337441838469616
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q28",
+        "type": "nearby_intent",
+        "query": "Remove a former employee's access to the workspace",
+        "relevant": [
+          "D16"
+        ],
+        "results": [
+          {
+            "id": "D16",
+            "score": 0.37203081835440827
+          },
+          {
+            "id": "D18",
+            "score": 0.11921172337053984
+          },
+          {
+            "id": "D04",
+            "score": 0.11666399258991378
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      }
+    ],
+    "Sentence Transformers": [
+      {
+        "id": "Q01",
+        "query": "How do I reset my forgotten password?",
+        "relevant": [
+          "D01"
+        ],
+        "results": [
+          {
+            "id": "D01",
+            "score": 0.793563961982727
+          },
+          {
+            "id": "D02",
+            "score": 0.5248126983642578
+          },
+          {
+            "id": "D05",
+            "score": 0.48942431807518005
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q02",
+        "query": "Where can I change my password without signing out?",
+        "relevant": [
+          "D02"
+        ],
+        "results": [
+          {
+            "id": "D02",
+            "score": 0.7253992557525635
+          },
+          {
+            "id": "D01",
+            "score": 0.5655459761619568
+          },
+          {
+            "id": "D03",
+            "score": 0.42262864112854004
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q03",
+        "query": "Set up an authenticator app for sign in",
+        "relevant": [
+          "D03"
+        ],
+        "results": [
+          {
+            "id": "D03",
+            "score": 0.5431092977523804
+          },
+          {
+            "id": "D27",
+            "score": 0.5180500149726868
+          },
+          {
+            "id": "D02",
+            "score": 0.41507554054260254
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q04",
+        "query": "I lost access to my old mailbox and cannot log in",
+        "relevant": [
+          "D04"
+        ],
+        "results": [
+          {
+            "id": "D04",
+            "score": 0.6394851207733154
+          },
+          {
+            "id": "D01",
+            "score": 0.5276708602905273
+          },
+          {
+            "id": "D06",
+            "score": 0.41688209772109985
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q05",
+        "query": "My account is locked after too many login attempts",
+        "relevant": [
+          "D05"
+        ],
+        "results": [
+          {
+            "id": "D05",
+            "score": 0.7525490522384644
+          },
+          {
+            "id": "D01",
+            "score": 0.47971850633621216
+          },
+          {
+            "id": "D02",
+            "score": 0.4679875075817108
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q06",
+        "query": "Stop the plan from renewing next month",
+        "relevant": [
+          "D08"
+        ],
+        "results": [
+          {
+            "id": "D08",
+            "score": 0.633899986743927
+          },
+          {
+            "id": "D11",
+            "score": 0.40098029375076294
+          },
+          {
+            "id": "D01",
+            "score": 0.31172484159469604
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q07",
+        "query": "I was billed twice for the same purchase",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D12",
+            "score": 0.5699993371963501
+          },
+          {
+            "id": "D09",
+            "score": 0.3712228536605835
+          },
+          {
+            "id": "D10",
+            "score": 0.35059648752212524
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q08",
+        "query": "Give a colleague permission to edit a workspace file",
+        "relevant": [
+          "D18",
+          "D14"
+        ],
+        "results": [
+          {
+            "id": "D15",
+            "score": 0.5604095458984375
+          },
+          {
+            "id": "D14",
+            "score": 0.5348560810089111
+          },
+          {
+            "id": "D17",
+            "score": 0.5284693837165833
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 0.5
+      },
+      {
+        "id": "Q09",
+        "query": "Bring back a file I accidentally removed",
+        "relevant": [
+          "D19"
+        ],
+        "results": [
+          {
+            "id": "D19",
+            "score": 0.4795464277267456
+          },
+          {
+            "id": "D04",
+            "score": 0.39975109696388245
+          },
+          {
+            "id": "D24",
+            "score": 0.24919241666793823
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q10",
+        "query": "What is the maximum payload size allowed for a document upload?",
+        "relevant": [
+          "D26",
+          "D25"
+        ],
+        "results": [
+          {
+            "id": "D26",
+            "score": 0.6922046542167664
+          },
+          {
+            "id": "D25",
+            "score": 0.49061551690101624
+          },
+          {
+            "id": "D29",
+            "score": 0.32307085394859314
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q11",
+        "query": "Why does my API call return HTTP 429?",
+        "relevant": [
+          "D29"
+        ],
+        "results": [
+          {
+            "id": "D29",
+            "score": 0.5122790336608887
+          },
+          {
+            "id": "D30",
+            "score": 0.45616066455841064
+          },
+          {
+            "id": "D35",
+            "score": 0.2784022092819214
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q12",
+        "query": "Webhook callback gets retried repeatedly after timeout",
+        "relevant": [
+          "D32"
+        ],
+        "results": [
+          {
+            "id": "D32",
+            "score": 0.6812504529953003
+          },
+          {
+            "id": "D31",
+            "score": 0.479562371969223
+          },
+          {
+            "id": "D29",
+            "score": 0.4182546138763428
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q13",
+        "query": "Where do I find the receipt for accounting?",
+        "relevant": [
+          "D10"
+        ],
+        "results": [
+          {
+            "id": "D10",
+            "score": 0.5075300931930542
+          },
+          {
+            "id": "D09",
+            "score": 0.29680344462394714
+          },
+          {
+            "id": "D04",
+            "score": 0.29227936267852783
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q14",
+        "query": "My browser shows a stale version of the page",
+        "relevant": [
+          "D24",
+          "D23"
+        ],
+        "results": [
+          {
+            "id": "D24",
+            "score": 0.5521804094314575
+          },
+          {
+            "id": "D22",
+            "score": 0.48998379707336426
+          },
+          {
+            "id": "D23",
+            "score": 0.4673665761947632
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q15",
+        "query": "Change the local time shown on reports",
+        "relevant": [
+          "D33"
+        ],
+        "results": [
+          {
+            "id": "D33",
+            "score": 0.6359485387802124
+          },
+          {
+            "id": "D34",
+            "score": 0.2720750570297241
+          },
+          {
+            "id": "D11",
+            "score": 0.2242007702589035
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q16",
+        "query": "Revoke a leaked secret used by an integration",
+        "relevant": [
+          "D28"
+        ],
+        "results": [
+          {
+            "id": "D28",
+            "score": 0.5549852252006531
+          },
+          {
+            "id": "D27",
+            "score": 0.4237489104270935
+          },
+          {
+            "id": "D16",
+            "score": 0.2522738575935364
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q17",
+        "type": "targeted_paraphrase",
+        "query": "There are two transactions for one order on my card statement",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D12",
+            "score": 0.3790651559829712
+          },
+          {
+            "id": "D11",
+            "score": 0.35339853167533875
+          },
+          {
+            "id": "D03",
+            "score": 0.22861099243164062
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q18",
+        "type": "targeted_paraphrase",
+        "query": "I think the same purchase was charged twice",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D12",
+            "score": 0.6261781454086304
+          },
+          {
+            "id": "D09",
+            "score": 0.3007762134075165
+          },
+          {
+            "id": "D05",
+            "score": 0.25758033990859985
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q19",
+        "type": "technical",
+        "query": "A duplicate payment authorization and settlement both appear",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D12",
+            "score": 0.656419038772583
+          },
+          {
+            "id": "D03",
+            "score": 0.2907060384750366
+          },
+          {
+            "id": "D35",
+            "score": 0.26262450218200684
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q20",
+        "type": "targeted_paraphrase",
+        "query": "Let my coworker edit this file through a shared link",
+        "relevant": [
+          "D18"
+        ],
+        "results": [
+          {
+            "id": "D18",
+            "score": 0.5950818657875061
+          },
+          {
+            "id": "D14",
+            "score": 0.37155282497406006
+          },
+          {
+            "id": "D15",
+            "score": 0.2766684889793396
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q21",
+        "type": "targeted_paraphrase",
+        "query": "How can I grant a teammate editor access to a document?",
+        "relevant": [
+          "D18",
+          "D14"
+        ],
+        "results": [
+          {
+            "id": "D14",
+            "score": 0.5934225916862488
+          },
+          {
+            "id": "D18",
+            "score": 0.4866708219051361
+          },
+          {
+            "id": "D13",
+            "score": 0.4260520935058594
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q22",
+        "type": "paraphrase",
+        "query": "Add a new employee to our workspace",
+        "relevant": [
+          "D14"
+        ],
+        "results": [
+          {
+            "id": "D14",
+            "score": 0.5664900541305542
+          },
+          {
+            "id": "D17",
+            "score": 0.5288108587265015
+          },
+          {
+            "id": "D13",
+            "score": 0.5115959644317627
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q23",
+        "type": "nearby_intent",
+        "query": "Change a workspace user's permissions from viewer to editor",
+        "relevant": [
+          "D15"
+        ],
+        "results": [
+          {
+            "id": "D15",
+            "score": 0.6654495000839233
+          },
+          {
+            "id": "D17",
+            "score": 0.5106737613677979
+          },
+          {
+            "id": "D16",
+            "score": 0.4031841456890106
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q24",
+        "type": "technical",
+        "query": "My uploaded file exceeds the allowed size; what is the limit?",
+        "relevant": [
+          "D26",
+          "D25"
+        ],
+        "results": [
+          {
+            "id": "D26",
+            "score": 0.7009326219558716
+          },
+          {
+            "id": "D25",
+            "score": 0.6660436987876892
+          },
+          {
+            "id": "D29",
+            "score": 0.29672467708587646
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q25",
+        "type": "paraphrase",
+        "query": "I deleted a document by mistake; can I restore it?",
+        "relevant": [
+          "D19"
+        ],
+        "results": [
+          {
+            "id": "D19",
+            "score": 0.6968128085136414
+          },
+          {
+            "id": "D04",
+            "score": 0.38402652740478516
+          },
+          {
+            "id": "D24",
+            "score": 0.2929263114929199
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q26",
+        "type": "paraphrase",
+        "query": "I no longer have access to my company email but need my account",
+        "relevant": [
+          "D04"
+        ],
+        "results": [
+          {
+            "id": "D04",
+            "score": 0.6486713886260986
+          },
+          {
+            "id": "D01",
+            "score": 0.507232666015625
+          },
+          {
+            "id": "D06",
+            "score": 0.4214332699775696
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q27",
+        "type": "technical",
+        "query": "My API requests keep returning HTTP 429",
+        "relevant": [
+          "D29"
+        ],
+        "results": [
+          {
+            "id": "D29",
+            "score": 0.5945940017700195
+          },
+          {
+            "id": "D30",
+            "score": 0.5232860445976257
+          },
+          {
+            "id": "D32",
+            "score": 0.3283984363079071
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q28",
+        "type": "nearby_intent",
+        "query": "Remove a former employee's access to the workspace",
+        "relevant": [
+          "D16"
+        ],
+        "results": [
+          {
+            "id": "D16",
+            "score": 0.7226154804229736
+          },
+          {
+            "id": "D17",
+            "score": 0.6234855651855469
+          },
+          {
+            "id": "D15",
+            "score": 0.517539918422699
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      }
+    ],
+    "Hybrid (RRF)": [
+      {
+        "id": "Q01",
+        "query": "How do I reset my forgotten password?",
+        "relevant": [
+          "D01"
+        ],
+        "results": [
+          {
+            "id": "D01",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D02",
+            "score": 0.03200204813108039
+          },
+          {
+            "id": "D05",
+            "score": 0.03200204813108039
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q02",
+        "query": "Where can I change my password without signing out?",
+        "relevant": [
+          "D02"
+        ],
+        "results": [
+          {
+            "id": "D02",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D01",
+            "score": 0.03225806451612903
+          },
+          {
+            "id": "D05",
+            "score": 0.03125
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q03",
+        "query": "Set up an authenticator app for sign in",
+        "relevant": [
+          "D03"
+        ],
+        "results": [
+          {
+            "id": "D03",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D02",
+            "score": 0.030798389007344232
+          },
+          {
+            "id": "D05",
+            "score": 0.030776515151515152
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q04",
+        "query": "I lost access to my old mailbox and cannot log in",
+        "relevant": [
+          "D04"
+        ],
+        "results": [
+          {
+            "id": "D04",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D06",
+            "score": 0.031746031746031744
+          },
+          {
+            "id": "D01",
+            "score": 0.03128054740957967
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q05",
+        "query": "My account is locked after too many login attempts",
+        "relevant": [
+          "D05"
+        ],
+        "results": [
+          {
+            "id": "D05",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D04",
+            "score": 0.03149801587301587
+          },
+          {
+            "id": "D01",
+            "score": 0.03128054740957967
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q06",
+        "query": "Stop the plan from renewing next month",
+        "relevant": [
+          "D08"
+        ],
+        "results": [
+          {
+            "id": "D08",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D01",
+            "score": 0.03200204813108039
+          },
+          {
+            "id": "D02",
+            "score": 0.03149801587301587
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q07",
+        "query": "I was billed twice for the same purchase",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D03",
+            "score": 0.030798389007344232
+          },
+          {
+            "id": "D04",
+            "score": 0.030776515151515152
+          },
+          {
+            "id": "D09",
+            "score": 0.030621785881252923
+          }
+        ],
+        "hit_rate@3": 0.0,
+        "mrr@3": 0.0
+      },
+      {
+        "id": "Q08",
+        "query": "Give a colleague permission to edit a workspace file",
+        "relevant": [
+          "D18",
+          "D14"
+        ],
+        "results": [
+          {
+            "id": "D15",
+            "score": 0.03252247488101534
+          },
+          {
+            "id": "D13",
+            "score": 0.03149801587301587
+          },
+          {
+            "id": "D14",
+            "score": 0.030621785881252923
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 0.3333333333333333
+      },
+      {
+        "id": "Q09",
+        "query": "Bring back a file I accidentally removed",
+        "relevant": [
+          "D19"
+        ],
+        "results": [
+          {
+            "id": "D04",
+            "score": 0.03128054740957967
+          },
+          {
+            "id": "D01",
+            "score": 0.031024531024531024
+          },
+          {
+            "id": "D25",
+            "score": 0.029906956136464335
+          }
+        ],
+        "hit_rate@3": 0.0,
+        "mrr@3": 0.0
+      },
+      {
+        "id": "Q10",
+        "query": "What is the maximum payload size allowed for a document upload?",
+        "relevant": [
+          "D26",
+          "D25"
+        ],
+        "results": [
+          {
+            "id": "D25",
+            "score": 0.03252247488101534
+          },
+          {
+            "id": "D26",
+            "score": 0.032018442622950824
+          },
+          {
+            "id": "D19",
+            "score": 0.031754032258064516
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q11",
+        "query": "Why does my API call return HTTP 429?",
+        "relevant": [
+          "D29"
+        ],
+        "results": [
+          {
+            "id": "D29",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D30",
+            "score": 0.0315136476426799
+          },
+          {
+            "id": "D27",
+            "score": 0.031054405392392875
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q12",
+        "query": "Webhook callback gets retried repeatedly after timeout",
+        "relevant": [
+          "D32"
+        ],
+        "results": [
+          {
+            "id": "D31",
+            "score": 0.03252247488101534
+          },
+          {
+            "id": "D32",
+            "score": 0.03252247488101534
+          },
+          {
+            "id": "D05",
+            "score": 0.029850746268656716
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 0.5
+      },
+      {
+        "id": "Q13",
+        "query": "Where do I find the receipt for accounting?",
+        "relevant": [
+          "D10"
+        ],
+        "results": [
+          {
+            "id": "D04",
+            "score": 0.032266458495966696
+          },
+          {
+            "id": "D10",
+            "score": 0.030679156908665108
+          },
+          {
+            "id": "D09",
+            "score": 0.030621785881252923
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 0.5
+      },
+      {
+        "id": "Q14",
+        "query": "My browser shows a stale version of the page",
+        "relevant": [
+          "D24",
+          "D23"
+        ],
+        "results": [
+          {
+            "id": "D24",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D22",
+            "score": 0.03200204813108039
+          },
+          {
+            "id": "D23",
+            "score": 0.03200204813108039
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q15",
+        "query": "Change the local time shown on reports",
+        "relevant": [
+          "D33"
+        ],
+        "results": [
+          {
+            "id": "D33",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D34",
+            "score": 0.03200204813108039
+          },
+          {
+            "id": "D11",
+            "score": 0.031024531024531024
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q16",
+        "query": "Revoke a leaked secret used by an integration",
+        "relevant": [
+          "D28"
+        ],
+        "results": [
+          {
+            "id": "D28",
+            "score": 0.032018442622950824
+          },
+          {
+            "id": "D27",
+            "score": 0.03200204813108039
+          },
+          {
+            "id": "D18",
+            "score": 0.03177805800756621
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q17",
+        "type": "targeted_paraphrase",
+        "query": "There are two transactions for one order on my card statement",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D11",
+            "score": 0.03252247488101534
+          },
+          {
+            "id": "D35",
+            "score": 0.031754032258064516
+          },
+          {
+            "id": "D03",
+            "score": 0.03125763125763126
+          }
+        ],
+        "hit_rate@3": 0.0,
+        "mrr@3": 0.0
+      },
+      {
+        "id": "Q18",
+        "type": "targeted_paraphrase",
+        "query": "I think the same purchase was charged twice",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D03",
+            "score": 0.03149801587301587
+          },
+          {
+            "id": "D05",
+            "score": 0.03125763125763126
+          },
+          {
+            "id": "D01",
+            "score": 0.030621785881252923
+          }
+        ],
+        "hit_rate@3": 0.0,
+        "mrr@3": 0.0
+      },
+      {
+        "id": "Q19",
+        "type": "technical",
+        "query": "A duplicate payment authorization and settlement both appear",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D12",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D35",
+            "score": 0.031024531024531024
+          },
+          {
+            "id": "D09",
+            "score": 0.031009615384615385
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q20",
+        "type": "targeted_paraphrase",
+        "query": "Let my coworker edit this file through a shared link",
+        "relevant": [
+          "D18"
+        ],
+        "results": [
+          {
+            "id": "D18",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D15",
+            "score": 0.030798389007344232
+          },
+          {
+            "id": "D26",
+            "score": 0.030776515151515152
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q21",
+        "type": "targeted_paraphrase",
+        "query": "How can I grant a teammate editor access to a document?",
+        "relevant": [
+          "D18",
+          "D14"
+        ],
+        "results": [
+          {
+            "id": "D14",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D18",
+            "score": 0.03225806451612903
+          },
+          {
+            "id": "D15",
+            "score": 0.03125
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q22",
+        "type": "paraphrase",
+        "query": "Add a new employee to our workspace",
+        "relevant": [
+          "D14"
+        ],
+        "results": [
+          {
+            "id": "D13",
+            "score": 0.032266458495966696
+          },
+          {
+            "id": "D14",
+            "score": 0.031099324975891997
+          },
+          {
+            "id": "D16",
+            "score": 0.031009615384615385
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 0.5
+      },
+      {
+        "id": "Q23",
+        "type": "nearby_intent",
+        "query": "Change a workspace user's permissions from viewer to editor",
+        "relevant": [
+          "D15"
+        ],
+        "results": [
+          {
+            "id": "D15",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D16",
+            "score": 0.031024531024531024
+          },
+          {
+            "id": "D13",
+            "score": 0.031009615384615385
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q24",
+        "type": "technical",
+        "query": "My uploaded file exceeds the allowed size; what is the limit?",
+        "relevant": [
+          "D26",
+          "D25"
+        ],
+        "results": [
+          {
+            "id": "D25",
+            "score": 0.03252247488101534
+          },
+          {
+            "id": "D26",
+            "score": 0.03252247488101534
+          },
+          {
+            "id": "D29",
+            "score": 0.031746031746031744
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q25",
+        "type": "paraphrase",
+        "query": "I deleted a document by mistake; can I restore it?",
+        "relevant": [
+          "D19"
+        ],
+        "results": [
+          {
+            "id": "D19",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D18",
+            "score": 0.031754032258064516
+          },
+          {
+            "id": "D04",
+            "score": 0.031054405392392875
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q26",
+        "type": "paraphrase",
+        "query": "I no longer have access to my company email but need my account",
+        "relevant": [
+          "D04"
+        ],
+        "results": [
+          {
+            "id": "D04",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D01",
+            "score": 0.03200204813108039
+          },
+          {
+            "id": "D06",
+            "score": 0.03200204813108039
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q27",
+        "type": "technical",
+        "query": "My API requests keep returning HTTP 429",
+        "relevant": [
+          "D29"
+        ],
+        "results": [
+          {
+            "id": "D29",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D30",
+            "score": 0.031754032258064516
+          },
+          {
+            "id": "D28",
+            "score": 0.03149801587301587
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q28",
+        "type": "nearby_intent",
+        "query": "Remove a former employee's access to the workspace",
+        "relevant": [
+          "D16"
+        ],
+        "results": [
+          {
+            "id": "D16",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D17",
+            "score": 0.030621785881252923
+          },
+          {
+            "id": "D13",
+            "score": 0.030536130536130537
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      }
+    ],
+    "TF-IDF (intent aliases)": [
+      {
+        "id": "Q01",
+        "query": "How do I reset my forgotten password?",
+        "relevant": [
+          "D01"
+        ],
+        "results": [
+          {
+            "id": "D01",
+            "score": 0.567817232748235
+          },
+          {
+            "id": "D05",
+            "score": 0.13475626838256602
+          },
+          {
+            "id": "D02",
+            "score": 0.12132750365979826
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q02",
+        "query": "Where can I change my password without signing out?",
+        "relevant": [
+          "D02"
+        ],
+        "results": [
+          {
+            "id": "D02",
+            "score": 0.45300168863384793
+          },
+          {
+            "id": "D01",
+            "score": 0.11453702371861642
+          },
+          {
+            "id": "D34",
+            "score": 0.09464168233643581
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q03",
+        "query": "Set up an authenticator app for sign in",
+        "relevant": [
+          "D03"
+        ],
+        "results": [
+          {
+            "id": "D03",
+            "score": 0.24816898929546022
+          },
+          {
+            "id": "D33",
+            "score": 0.0927146576493169
+          },
+          {
+            "id": "D11",
+            "score": 0.06050966148279554
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q04",
+        "query": "I lost access to my old mailbox and cannot log in",
+        "relevant": [
+          "D04"
+        ],
+        "results": [
+          {
+            "id": "D04",
+            "score": 0.26539578951692694
+          },
+          {
+            "id": "D18",
+            "score": 0.09546265774119979
+          },
+          {
+            "id": "D06",
+            "score": 0.08269819931099075
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q05",
+        "query": "My account is locked after too many login attempts",
+        "relevant": [
+          "D05"
+        ],
+        "results": [
+          {
+            "id": "D05",
+            "score": 0.2734861115725925
+          },
+          {
+            "id": "D06",
+            "score": 0.07127807106864345
+          },
+          {
+            "id": "D04",
+            "score": 0.0685891740849241
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q06",
+        "query": "Stop the plan from renewing next month",
+        "relevant": [
+          "D08"
+        ],
+        "results": [
+          {
+            "id": "D08",
+            "score": 0.3062221339758268
+          },
+          {
+            "id": "D01",
+            "score": 0.0
+          },
+          {
+            "id": "D02",
+            "score": 0.0
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q07",
+        "query": "I was billed twice for the same purchase",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D12",
+            "score": 0.2980988797615949
+          },
+          {
+            "id": "D02",
+            "score": 0.06840479368456655
+          },
+          {
+            "id": "D01",
+            "score": 0.0
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q08",
+        "query": "Give a colleague permission to edit a workspace file",
+        "relevant": [
+          "D18",
+          "D14"
+        ],
+        "results": [
+          {
+            "id": "D18",
+            "score": 0.29107066940819115
+          },
+          {
+            "id": "D25",
+            "score": 0.11934871091490833
+          },
+          {
+            "id": "D14",
+            "score": 0.10192301544125243
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q09",
+        "query": "Bring back a file I accidentally removed",
+        "relevant": [
+          "D19"
+        ],
+        "results": [
+          {
+            "id": "D25",
+            "score": 0.2678424208895755
+          },
+          {
+            "id": "D18",
+            "score": 0.16404752686415336
+          },
+          {
+            "id": "D26",
+            "score": 0.12005558277656242
+          }
+        ],
+        "hit_rate@3": 0.0,
+        "mrr@3": 0.0
+      },
+      {
+        "id": "Q10",
+        "query": "What is the maximum payload size allowed for a document upload?",
+        "relevant": [
+          "D26",
+          "D25"
+        ],
+        "results": [
+          {
+            "id": "D25",
+            "score": 0.21616353392359186
+          },
+          {
+            "id": "D19",
+            "score": 0.13726193042310628
+          },
+          {
+            "id": "D18",
+            "score": 0.10624738851695731
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q11",
+        "query": "Why does my API call return HTTP 429?",
+        "relevant": [
+          "D29"
+        ],
+        "results": [
+          {
+            "id": "D29",
+            "score": 0.16425412447830612
+          },
+          {
+            "id": "D27",
+            "score": 0.10440740529974388
+          },
+          {
+            "id": "D24",
+            "score": 0.08482485184713244
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q12",
+        "query": "Webhook callback gets retried repeatedly after timeout",
+        "relevant": [
+          "D32"
+        ],
+        "results": [
+          {
+            "id": "D31",
+            "score": 0.28632527790457296
+          },
+          {
+            "id": "D32",
+            "score": 0.21222466730124587
+          },
+          {
+            "id": "D01",
+            "score": 0.0
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 0.5
+      },
+      {
+        "id": "Q13",
+        "query": "Where do I find the receipt for accounting?",
+        "relevant": [
+          "D10"
+        ],
+        "results": [
+          {
+            "id": "D04",
+            "score": 0.1508604939436876
+          },
+          {
+            "id": "D01",
+            "score": 0.0
+          },
+          {
+            "id": "D02",
+            "score": 0.0
+          }
+        ],
+        "hit_rate@3": 0.0,
+        "mrr@3": 0.0
+      },
+      {
+        "id": "Q14",
+        "query": "My browser shows a stale version of the page",
+        "relevant": [
+          "D24",
+          "D23"
+        ],
+        "results": [
+          {
+            "id": "D24",
+            "score": 0.2704892984644756
+          },
+          {
+            "id": "D23",
+            "score": 0.20695864369060346
+          },
+          {
+            "id": "D22",
+            "score": 0.15754577607416992
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q15",
+        "query": "Change the local time shown on reports",
+        "relevant": [
+          "D33"
+        ],
+        "results": [
+          {
+            "id": "D33",
+            "score": 0.23357017543315947
+          },
+          {
+            "id": "D02",
+            "score": 0.10795618518848847
+          },
+          {
+            "id": "D34",
+            "score": 0.08902573354269047
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q16",
+        "query": "Revoke a leaked secret used by an integration",
+        "relevant": [
+          "D28"
+        ],
+        "results": [
+          {
+            "id": "D31",
+            "score": 0.09647448779590427
+          },
+          {
+            "id": "D27",
+            "score": 0.09574966457632038
+          },
+          {
+            "id": "D28",
+            "score": 0.09483746423715644
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 0.3333333333333333
+      },
+      {
+        "id": "Q17",
+        "type": "targeted_paraphrase",
+        "query": "There are two transactions for one order on my card statement",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D11",
+            "score": 0.29680325880845415
+          },
+          {
+            "id": "D35",
+            "score": 0.1327759025342203
+          },
+          {
+            "id": "D01",
+            "score": 0.0
+          }
+        ],
+        "hit_rate@3": 0.0,
+        "mrr@3": 0.0
+      },
+      {
+        "id": "Q18",
+        "type": "targeted_paraphrase",
+        "query": "I think the same purchase was charged twice",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D12",
+            "score": 0.4003242095930206
+          },
+          {
+            "id": "D02",
+            "score": 0.06086981812358192
+          },
+          {
+            "id": "D01",
+            "score": 0.0
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q19",
+        "type": "technical",
+        "query": "A duplicate payment authorization and settlement both appear",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D12",
+            "score": 0.27723558101303103
+          },
+          {
+            "id": "D11",
+            "score": 0.12913154203850088
+          },
+          {
+            "id": "D27",
+            "score": 0.06799908466753517
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q20",
+        "type": "targeted_paraphrase",
+        "query": "Let my coworker edit this file through a shared link",
+        "relevant": [
+          "D18"
+        ],
+        "results": [
+          {
+            "id": "D18",
+            "score": 0.3242582474797887
+          },
+          {
+            "id": "D25",
+            "score": 0.10978412871039749
+          },
+          {
+            "id": "D01",
+            "score": 0.08321833387663427
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q21",
+        "type": "targeted_paraphrase",
+        "query": "How can I grant a teammate editor access to a document?",
+        "relevant": [
+          "D18",
+          "D14"
+        ],
+        "results": [
+          {
+            "id": "D18",
+            "score": 0.2626021990692837
+          },
+          {
+            "id": "D14",
+            "score": 0.19415008465253777
+          },
+          {
+            "id": "D19",
+            "score": 0.10811964597786129
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q22",
+        "type": "paraphrase",
+        "query": "Add a new employee to our workspace",
+        "relevant": [
+          "D14"
+        ],
+        "results": [
+          {
+            "id": "D13",
+            "score": 0.17330425195519794
+          },
+          {
+            "id": "D11",
+            "score": 0.15237072489637613
+          },
+          {
+            "id": "D14",
+            "score": 0.14518503392719306
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 0.3333333333333333
+      },
+      {
+        "id": "Q23",
+        "type": "nearby_intent",
+        "query": "Change a workspace user's permissions from viewer to editor",
+        "relevant": [
+          "D15"
+        ],
+        "results": [
+          {
+            "id": "D15",
+            "score": 0.36542804036226045
+          },
+          {
+            "id": "D02",
+            "score": 0.08606302176707854
+          },
+          {
+            "id": "D34",
+            "score": 0.07097160417754088
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q24",
+        "type": "technical",
+        "query": "My uploaded file exceeds the allowed size; what is the limit?",
+        "relevant": [
+          "D26",
+          "D25"
+        ],
+        "results": [
+          {
+            "id": "D25",
+            "score": 0.34415369946732255
+          },
+          {
+            "id": "D26",
+            "score": 0.10437082200837701
+          },
+          {
+            "id": "D18",
+            "score": 0.06522878653245757
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q25",
+        "type": "paraphrase",
+        "query": "I deleted a document by mistake; can I restore it?",
+        "relevant": [
+          "D19"
+        ],
+        "results": [
+          {
+            "id": "D19",
+            "score": 0.4927511095232784
+          },
+          {
+            "id": "D18",
+            "score": 0.08727172269507301
+          },
+          {
+            "id": "D20",
+            "score": 0.054756033190560015
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q26",
+        "type": "paraphrase",
+        "query": "I no longer have access to my company email but need my account",
+        "relevant": [
+          "D04"
+        ],
+        "results": [
+          {
+            "id": "D04",
+            "score": 0.3190492222203364
+          },
+          {
+            "id": "D06",
+            "score": 0.2295755609861332
+          },
+          {
+            "id": "D01",
+            "score": 0.1408423429140431
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q27",
+        "type": "technical",
+        "query": "My API requests keep returning HTTP 429",
+        "relevant": [
+          "D29"
+        ],
+        "results": [
+          {
+            "id": "D29",
+            "score": 0.35216734878281736
+          },
+          {
+            "id": "D27",
+            "score": 0.10440740529974388
+          },
+          {
+            "id": "D28",
+            "score": 0.07337441838469616
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q28",
+        "type": "nearby_intent",
+        "query": "Remove a former employee's access to the workspace",
+        "relevant": [
+          "D16"
+        ],
+        "results": [
+          {
+            "id": "D16",
+            "score": 0.37111244925086745
+          },
+          {
+            "id": "D14",
+            "score": 0.11956172201922649
+          },
+          {
+            "id": "D18",
+            "score": 0.11590469690948862
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      }
+    ],
+    "Hybrid (RRF + intent aliases)": [
+      {
+        "id": "Q01",
+        "query": "How do I reset my forgotten password?",
+        "relevant": [
+          "D01"
+        ],
+        "results": [
+          {
+            "id": "D01",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D02",
+            "score": 0.03200204813108039
+          },
+          {
+            "id": "D05",
+            "score": 0.03200204813108039
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q02",
+        "query": "Where can I change my password without signing out?",
+        "relevant": [
+          "D02"
+        ],
+        "results": [
+          {
+            "id": "D02",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D01",
+            "score": 0.03225806451612903
+          },
+          {
+            "id": "D05",
+            "score": 0.031009615384615385
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q03",
+        "query": "Set up an authenticator app for sign in",
+        "relevant": [
+          "D03"
+        ],
+        "results": [
+          {
+            "id": "D03",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D02",
+            "score": 0.030798389007344232
+          },
+          {
+            "id": "D05",
+            "score": 0.030776515151515152
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q04",
+        "query": "I lost access to my old mailbox and cannot log in",
+        "relevant": [
+          "D04"
+        ],
+        "results": [
+          {
+            "id": "D04",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D06",
+            "score": 0.031746031746031744
+          },
+          {
+            "id": "D01",
+            "score": 0.031054405392392875
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q05",
+        "query": "My account is locked after too many login attempts",
+        "relevant": [
+          "D05"
+        ],
+        "results": [
+          {
+            "id": "D05",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D04",
+            "score": 0.03149801587301587
+          },
+          {
+            "id": "D01",
+            "score": 0.03128054740957967
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q06",
+        "query": "Stop the plan from renewing next month",
+        "relevant": [
+          "D08"
+        ],
+        "results": [
+          {
+            "id": "D08",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D01",
+            "score": 0.03200204813108039
+          },
+          {
+            "id": "D02",
+            "score": 0.03149801587301587
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q07",
+        "query": "I was billed twice for the same purchase",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D12",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D03",
+            "score": 0.03055037313432836
+          },
+          {
+            "id": "D04",
+            "score": 0.030536130536130537
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q08",
+        "query": "Give a colleague permission to edit a workspace file",
+        "relevant": [
+          "D18",
+          "D14"
+        ],
+        "results": [
+          {
+            "id": "D15",
+            "score": 0.032018442622950824
+          },
+          {
+            "id": "D14",
+            "score": 0.03200204813108039
+          },
+          {
+            "id": "D18",
+            "score": 0.031544957774465976
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 0.5
+      },
+      {
+        "id": "Q09",
+        "query": "Bring back a file I accidentally removed",
+        "relevant": [
+          "D19"
+        ],
+        "results": [
+          {
+            "id": "D04",
+            "score": 0.031054405392392875
+          },
+          {
+            "id": "D18",
+            "score": 0.030834914611005692
+          },
+          {
+            "id": "D01",
+            "score": 0.030776515151515152
+          }
+        ],
+        "hit_rate@3": 0.0,
+        "mrr@3": 0.0
+      },
+      {
+        "id": "Q10",
+        "query": "What is the maximum payload size allowed for a document upload?",
+        "relevant": [
+          "D26",
+          "D25"
+        ],
+        "results": [
+          {
+            "id": "D25",
+            "score": 0.03252247488101534
+          },
+          {
+            "id": "D26",
+            "score": 0.032018442622950824
+          },
+          {
+            "id": "D19",
+            "score": 0.031754032258064516
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q11",
+        "query": "Why does my API call return HTTP 429?",
+        "relevant": [
+          "D29"
+        ],
+        "results": [
+          {
+            "id": "D29",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D30",
+            "score": 0.0315136476426799
+          },
+          {
+            "id": "D27",
+            "score": 0.031054405392392875
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q12",
+        "query": "Webhook callback gets retried repeatedly after timeout",
+        "relevant": [
+          "D32"
+        ],
+        "results": [
+          {
+            "id": "D31",
+            "score": 0.03252247488101534
+          },
+          {
+            "id": "D32",
+            "score": 0.03252247488101534
+          },
+          {
+            "id": "D05",
+            "score": 0.029850746268656716
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 0.5
+      },
+      {
+        "id": "Q13",
+        "query": "Where do I find the receipt for accounting?",
+        "relevant": [
+          "D10"
+        ],
+        "results": [
+          {
+            "id": "D04",
+            "score": 0.032266458495966696
+          },
+          {
+            "id": "D10",
+            "score": 0.030679156908665108
+          },
+          {
+            "id": "D09",
+            "score": 0.030621785881252923
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 0.5
+      },
+      {
+        "id": "Q14",
+        "query": "My browser shows a stale version of the page",
+        "relevant": [
+          "D24",
+          "D23"
+        ],
+        "results": [
+          {
+            "id": "D24",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D22",
+            "score": 0.03200204813108039
+          },
+          {
+            "id": "D23",
+            "score": 0.03200204813108039
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q15",
+        "query": "Change the local time shown on reports",
+        "relevant": [
+          "D33"
+        ],
+        "results": [
+          {
+            "id": "D33",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D34",
+            "score": 0.03200204813108039
+          },
+          {
+            "id": "D15",
+            "score": 0.03125
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q16",
+        "query": "Revoke a leaked secret used by an integration",
+        "relevant": [
+          "D28"
+        ],
+        "results": [
+          {
+            "id": "D28",
+            "score": 0.032266458495966696
+          },
+          {
+            "id": "D27",
+            "score": 0.03225806451612903
+          },
+          {
+            "id": "D01",
+            "score": 0.031009615384615385
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q17",
+        "type": "targeted_paraphrase",
+        "query": "There are two transactions for one order on my card statement",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D11",
+            "score": 0.03252247488101534
+          },
+          {
+            "id": "D35",
+            "score": 0.031754032258064516
+          },
+          {
+            "id": "D03",
+            "score": 0.03125763125763126
+          }
+        ],
+        "hit_rate@3": 0.0,
+        "mrr@3": 0.0
+      },
+      {
+        "id": "Q18",
+        "type": "targeted_paraphrase",
+        "query": "I think the same purchase was charged twice",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D12",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D03",
+            "score": 0.03125
+          },
+          {
+            "id": "D05",
+            "score": 0.031024531024531024
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q19",
+        "type": "technical",
+        "query": "A duplicate payment authorization and settlement both appear",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D12",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D35",
+            "score": 0.031024531024531024
+          },
+          {
+            "id": "D09",
+            "score": 0.031009615384615385
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q20",
+        "type": "targeted_paraphrase",
+        "query": "Let my coworker edit this file through a shared link",
+        "relevant": [
+          "D18"
+        ],
+        "results": [
+          {
+            "id": "D18",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D14",
+            "score": 0.031754032258064516
+          },
+          {
+            "id": "D15",
+            "score": 0.03057889822595705
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q21",
+        "type": "targeted_paraphrase",
+        "query": "How can I grant a teammate editor access to a document?",
+        "relevant": [
+          "D18",
+          "D14"
+        ],
+        "results": [
+          {
+            "id": "D14",
+            "score": 0.03252247488101534
+          },
+          {
+            "id": "D18",
+            "score": 0.03252247488101534
+          },
+          {
+            "id": "D15",
+            "score": 0.03125
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q22",
+        "type": "paraphrase",
+        "query": "Add a new employee to our workspace",
+        "relevant": [
+          "D14"
+        ],
+        "results": [
+          {
+            "id": "D13",
+            "score": 0.032266458495966696
+          },
+          {
+            "id": "D14",
+            "score": 0.032266458495966696
+          },
+          {
+            "id": "D16",
+            "score": 0.03076923076923077
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 0.5
+      },
+      {
+        "id": "Q23",
+        "type": "nearby_intent",
+        "query": "Change a workspace user's permissions from viewer to editor",
+        "relevant": [
+          "D15"
+        ],
+        "results": [
+          {
+            "id": "D15",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D13",
+            "score": 0.031009615384615385
+          },
+          {
+            "id": "D16",
+            "score": 0.030798389007344232
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q24",
+        "type": "technical",
+        "query": "My uploaded file exceeds the allowed size; what is the limit?",
+        "relevant": [
+          "D26",
+          "D25"
+        ],
+        "results": [
+          {
+            "id": "D25",
+            "score": 0.03252247488101534
+          },
+          {
+            "id": "D26",
+            "score": 0.03252247488101534
+          },
+          {
+            "id": "D29",
+            "score": 0.03149801587301587
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q25",
+        "type": "paraphrase",
+        "query": "I deleted a document by mistake; can I restore it?",
+        "relevant": [
+          "D19"
+        ],
+        "results": [
+          {
+            "id": "D19",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D18",
+            "score": 0.031754032258064516
+          },
+          {
+            "id": "D04",
+            "score": 0.031054405392392875
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q26",
+        "type": "paraphrase",
+        "query": "I no longer have access to my company email but need my account",
+        "relevant": [
+          "D04"
+        ],
+        "results": [
+          {
+            "id": "D04",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D01",
+            "score": 0.03200204813108039
+          },
+          {
+            "id": "D06",
+            "score": 0.03200204813108039
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q27",
+        "type": "technical",
+        "query": "My API requests keep returning HTTP 429",
+        "relevant": [
+          "D29"
+        ],
+        "results": [
+          {
+            "id": "D29",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D30",
+            "score": 0.031754032258064516
+          },
+          {
+            "id": "D28",
+            "score": 0.03149801587301587
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q28",
+        "type": "nearby_intent",
+        "query": "Remove a former employee's access to the workspace",
+        "relevant": [
+          "D16"
+        ],
+        "results": [
+          {
+            "id": "D16",
+            "score": 0.03278688524590164
+          },
+          {
+            "id": "D14",
+            "score": 0.031754032258064516
+          },
+          {
+            "id": "D17",
+            "score": 0.030621785881252923
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      }
+    ],
+    "Sentence Transformers (sentence chunks)": [
+      {
+        "id": "Q01",
+        "query": "How do I reset my forgotten password?",
+        "relevant": [
+          "D01"
+        ],
+        "results": [
+          {
+            "id": "D01",
+            "score": 0.8105359077453613
+          },
+          {
+            "id": "D05",
+            "score": 0.567588210105896
+          },
+          {
+            "id": "D02",
+            "score": 0.5406898260116577
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q02",
+        "query": "Where can I change my password without signing out?",
+        "relevant": [
+          "D02"
+        ],
+        "results": [
+          {
+            "id": "D02",
+            "score": 0.7257080078125
+          },
+          {
+            "id": "D01",
+            "score": 0.5436739921569824
+          },
+          {
+            "id": "D24",
+            "score": 0.5230932235717773
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q03",
+        "query": "Set up an authenticator app for sign in",
+        "relevant": [
+          "D03"
+        ],
+        "results": [
+          {
+            "id": "D03",
+            "score": 0.587510883808136
+          },
+          {
+            "id": "D27",
+            "score": 0.5158652067184448
+          },
+          {
+            "id": "D02",
+            "score": 0.4273439645767212
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q04",
+        "query": "I lost access to my old mailbox and cannot log in",
+        "relevant": [
+          "D04"
+        ],
+        "results": [
+          {
+            "id": "D04",
+            "score": 0.7482882738113403
+          },
+          {
+            "id": "D01",
+            "score": 0.5871942639350891
+          },
+          {
+            "id": "D06",
+            "score": 0.4798530638217926
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q05",
+        "query": "My account is locked after too many login attempts",
+        "relevant": [
+          "D05"
+        ],
+        "results": [
+          {
+            "id": "D05",
+            "score": 0.7703444957733154
+          },
+          {
+            "id": "D01",
+            "score": 0.49151888489723206
+          },
+          {
+            "id": "D02",
+            "score": 0.48547840118408203
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q06",
+        "query": "Stop the plan from renewing next month",
+        "relevant": [
+          "D08"
+        ],
+        "results": [
+          {
+            "id": "D08",
+            "score": 0.6417303681373596
+          },
+          {
+            "id": "D11",
+            "score": 0.4280833303928375
+          },
+          {
+            "id": "D01",
+            "score": 0.32049012184143066
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q07",
+        "query": "I was billed twice for the same purchase",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D12",
+            "score": 0.6191230416297913
+          },
+          {
+            "id": "D09",
+            "score": 0.5762287378311157
+          },
+          {
+            "id": "D10",
+            "score": 0.49885380268096924
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q08",
+        "query": "Give a colleague permission to edit a workspace file",
+        "relevant": [
+          "D18",
+          "D14"
+        ],
+        "results": [
+          {
+            "id": "D15",
+            "score": 0.5407336354255676
+          },
+          {
+            "id": "D14",
+            "score": 0.5341792702674866
+          },
+          {
+            "id": "D13",
+            "score": 0.5276345014572144
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 0.5
+      },
+      {
+        "id": "Q09",
+        "query": "Bring back a file I accidentally removed",
+        "relevant": [
+          "D19"
+        ],
+        "results": [
+          {
+            "id": "D19",
+            "score": 0.5955739617347717
+          },
+          {
+            "id": "D04",
+            "score": 0.4217103123664856
+          },
+          {
+            "id": "D09",
+            "score": 0.31238853931427
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q10",
+        "query": "What is the maximum payload size allowed for a document upload?",
+        "relevant": [
+          "D26",
+          "D25"
+        ],
+        "results": [
+          {
+            "id": "D26",
+            "score": 0.6591870784759521
+          },
+          {
+            "id": "D25",
+            "score": 0.5042141675949097
+          },
+          {
+            "id": "D29",
+            "score": 0.35437193512916565
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q11",
+        "query": "Why does my API call return HTTP 429?",
+        "relevant": [
+          "D29"
+        ],
+        "results": [
+          {
+            "id": "D29",
+            "score": 0.6693068742752075
+          },
+          {
+            "id": "D30",
+            "score": 0.44569897651672363
+          },
+          {
+            "id": "D32",
+            "score": 0.320930153131485
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q12",
+        "query": "Webhook callback gets retried repeatedly after timeout",
+        "relevant": [
+          "D32"
+        ],
+        "results": [
+          {
+            "id": "D32",
+            "score": 0.7218484878540039
+          },
+          {
+            "id": "D31",
+            "score": 0.5884634256362915
+          },
+          {
+            "id": "D29",
+            "score": 0.45750507712364197
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q13",
+        "query": "Where do I find the receipt for accounting?",
+        "relevant": [
+          "D10"
+        ],
+        "results": [
+          {
+            "id": "D10",
+            "score": 0.5196115970611572
+          },
+          {
+            "id": "D09",
+            "score": 0.39955639839172363
+          },
+          {
+            "id": "D04",
+            "score": 0.3406396806240082
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q14",
+        "query": "My browser shows a stale version of the page",
+        "relevant": [
+          "D24",
+          "D23"
+        ],
+        "results": [
+          {
+            "id": "D23",
+            "score": 0.5637757778167725
+          },
+          {
+            "id": "D24",
+            "score": 0.5192610621452332
+          },
+          {
+            "id": "D22",
+            "score": 0.4595860242843628
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q15",
+        "query": "Change the local time shown on reports",
+        "relevant": [
+          "D33"
+        ],
+        "results": [
+          {
+            "id": "D33",
+            "score": 0.6200104355812073
+          },
+          {
+            "id": "D34",
+            "score": 0.30131104588508606
+          },
+          {
+            "id": "D10",
+            "score": 0.2326362133026123
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q16",
+        "query": "Revoke a leaked secret used by an integration",
+        "relevant": [
+          "D28"
+        ],
+        "results": [
+          {
+            "id": "D28",
+            "score": 0.5393447875976562
+          },
+          {
+            "id": "D27",
+            "score": 0.4790804982185364
+          },
+          {
+            "id": "D35",
+            "score": 0.29690712690353394
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q17",
+        "type": "targeted_paraphrase",
+        "query": "There are two transactions for one order on my card statement",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D12",
+            "score": 0.4872113764286041
+          },
+          {
+            "id": "D11",
+            "score": 0.44241416454315186
+          },
+          {
+            "id": "D09",
+            "score": 0.40475863218307495
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q18",
+        "type": "targeted_paraphrase",
+        "query": "I think the same purchase was charged twice",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D12",
+            "score": 0.6843894720077515
+          },
+          {
+            "id": "D09",
+            "score": 0.4452063739299774
+          },
+          {
+            "id": "D35",
+            "score": 0.3040120303630829
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q19",
+        "type": "technical",
+        "query": "A duplicate payment authorization and settlement both appear",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D12",
+            "score": 0.7169974446296692
+          },
+          {
+            "id": "D09",
+            "score": 0.35637548565864563
+          },
+          {
+            "id": "D03",
+            "score": 0.3175619840621948
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q20",
+        "type": "targeted_paraphrase",
+        "query": "Let my coworker edit this file through a shared link",
+        "relevant": [
+          "D18"
+        ],
+        "results": [
+          {
+            "id": "D18",
+            "score": 0.6117509007453918
+          },
+          {
+            "id": "D14",
+            "score": 0.35819149017333984
+          },
+          {
+            "id": "D15",
+            "score": 0.3273578882217407
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q21",
+        "type": "targeted_paraphrase",
+        "query": "How can I grant a teammate editor access to a document?",
+        "relevant": [
+          "D18",
+          "D14"
+        ],
+        "results": [
+          {
+            "id": "D14",
+            "score": 0.5724831819534302
+          },
+          {
+            "id": "D18",
+            "score": 0.5187958478927612
+          },
+          {
+            "id": "D15",
+            "score": 0.4577862024307251
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q22",
+        "type": "paraphrase",
+        "query": "Add a new employee to our workspace",
+        "relevant": [
+          "D14"
+        ],
+        "results": [
+          {
+            "id": "D13",
+            "score": 0.5823925137519836
+          },
+          {
+            "id": "D14",
+            "score": 0.5655406713485718
+          },
+          {
+            "id": "D17",
+            "score": 0.5351535081863403
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 0.5
+      },
+      {
+        "id": "Q23",
+        "type": "nearby_intent",
+        "query": "Change a workspace user's permissions from viewer to editor",
+        "relevant": [
+          "D15"
+        ],
+        "results": [
+          {
+            "id": "D15",
+            "score": 0.5972351431846619
+          },
+          {
+            "id": "D17",
+            "score": 0.5102263689041138
+          },
+          {
+            "id": "D13",
+            "score": 0.45438459515571594
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q24",
+        "type": "technical",
+        "query": "My uploaded file exceeds the allowed size; what is the limit?",
+        "relevant": [
+          "D26",
+          "D25"
+        ],
+        "results": [
+          {
+            "id": "D26",
+            "score": 0.7213426828384399
+          },
+          {
+            "id": "D25",
+            "score": 0.6810173392295837
+          },
+          {
+            "id": "D29",
+            "score": 0.3579058051109314
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q25",
+        "type": "paraphrase",
+        "query": "I deleted a document by mistake; can I restore it?",
+        "relevant": [
+          "D19"
+        ],
+        "results": [
+          {
+            "id": "D19",
+            "score": 0.7802691459655762
+          },
+          {
+            "id": "D04",
+            "score": 0.3878178000450134
+          },
+          {
+            "id": "D09",
+            "score": 0.3228853940963745
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q26",
+        "type": "paraphrase",
+        "query": "I no longer have access to my company email but need my account",
+        "relevant": [
+          "D04"
+        ],
+        "results": [
+          {
+            "id": "D04",
+            "score": 0.686226487159729
+          },
+          {
+            "id": "D01",
+            "score": 0.5691622495651245
+          },
+          {
+            "id": "D06",
+            "score": 0.45750224590301514
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q27",
+        "type": "technical",
+        "query": "My API requests keep returning HTTP 429",
+        "relevant": [
+          "D29"
+        ],
+        "results": [
+          {
+            "id": "D29",
+            "score": 0.6525465846061707
+          },
+          {
+            "id": "D30",
+            "score": 0.5140818357467651
+          },
+          {
+            "id": "D28",
+            "score": 0.38920503854751587
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q28",
+        "type": "nearby_intent",
+        "query": "Remove a former employee's access to the workspace",
+        "relevant": [
+          "D16"
+        ],
+        "results": [
+          {
+            "id": "D16",
+            "score": 0.7031484842300415
+          },
+          {
+            "id": "D17",
+            "score": 0.6328933238983154
+          },
+          {
+            "id": "D15",
+            "score": 0.613391637802124
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      }
+    ],
+    "Model comparison (sentence-transformers/multi-qa-MiniLM-L6-dot-v1)": [
+      {
+        "id": "Q01",
+        "query": "How do I reset my forgotten password?",
+        "relevant": [
+          "D01"
+        ],
+        "results": [
+          {
+            "id": "D02",
+            "score": 0.849540114402771
+          },
+          {
+            "id": "D01",
+            "score": 0.8353061676025391
+          },
+          {
+            "id": "D05",
+            "score": 0.8159812688827515
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 0.5
+      },
+      {
+        "id": "Q02",
+        "query": "Where can I change my password without signing out?",
+        "relevant": [
+          "D02"
+        ],
+        "results": [
+          {
+            "id": "D02",
+            "score": 0.8776956796646118
+          },
+          {
+            "id": "D05",
+            "score": 0.7524123787879944
+          },
+          {
+            "id": "D01",
+            "score": 0.7269347310066223
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q03",
+        "query": "Set up an authenticator app for sign in",
+        "relevant": [
+          "D03"
+        ],
+        "results": [
+          {
+            "id": "D27",
+            "score": 0.7744970321655273
+          },
+          {
+            "id": "D02",
+            "score": 0.7347010970115662
+          },
+          {
+            "id": "D03",
+            "score": 0.7070311903953552
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 0.3333333333333333
+      },
+      {
+        "id": "Q04",
+        "query": "I lost access to my old mailbox and cannot log in",
+        "relevant": [
+          "D04"
+        ],
+        "results": [
+          {
+            "id": "D06",
+            "score": 0.7643184661865234
+          },
+          {
+            "id": "D04",
+            "score": 0.7620314359664917
+          },
+          {
+            "id": "D02",
+            "score": 0.7438523769378662
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 0.5
+      },
+      {
+        "id": "Q05",
+        "query": "My account is locked after too many login attempts",
+        "relevant": [
+          "D05"
+        ],
+        "results": [
+          {
+            "id": "D05",
+            "score": 0.9113017320632935
+          },
+          {
+            "id": "D02",
+            "score": 0.7956037521362305
+          },
+          {
+            "id": "D35",
+            "score": 0.710853099822998
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q06",
+        "query": "Stop the plan from renewing next month",
+        "relevant": [
+          "D08"
+        ],
+        "results": [
+          {
+            "id": "D08",
+            "score": 0.7808760404586792
+          },
+          {
+            "id": "D11",
+            "score": 0.7410739660263062
+          },
+          {
+            "id": "D07",
+            "score": 0.6557441353797913
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q07",
+        "query": "I was billed twice for the same purchase",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D12",
+            "score": 0.724976122379303
+          },
+          {
+            "id": "D11",
+            "score": 0.6779307126998901
+          },
+          {
+            "id": "D05",
+            "score": 0.6412532329559326
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q08",
+        "query": "Give a colleague permission to edit a workspace file",
+        "relevant": [
+          "D18",
+          "D14"
+        ],
+        "results": [
+          {
+            "id": "D15",
+            "score": 0.7951124906539917
+          },
+          {
+            "id": "D13",
+            "score": 0.7558053731918335
+          },
+          {
+            "id": "D17",
+            "score": 0.7451476454734802
+          }
+        ],
+        "hit_rate@3": 0.0,
+        "mrr@3": 0.0
+      },
+      {
+        "id": "Q09",
+        "query": "Bring back a file I accidentally removed",
+        "relevant": [
+          "D19"
+        ],
+        "results": [
+          {
+            "id": "D18",
+            "score": 0.7031354308128357
+          },
+          {
+            "id": "D24",
+            "score": 0.6965998411178589
+          },
+          {
+            "id": "D04",
+            "score": 0.6787817478179932
+          }
+        ],
+        "hit_rate@3": 0.0,
+        "mrr@3": 0.0
+      },
+      {
+        "id": "Q10",
+        "query": "What is the maximum payload size allowed for a document upload?",
+        "relevant": [
+          "D26",
+          "D25"
+        ],
+        "results": [
+          {
+            "id": "D26",
+            "score": 0.7688870429992676
+          },
+          {
+            "id": "D25",
+            "score": 0.7530387043952942
+          },
+          {
+            "id": "D23",
+            "score": 0.6051724553108215
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q11",
+        "query": "Why does my API call return HTTP 429?",
+        "relevant": [
+          "D29"
+        ],
+        "results": [
+          {
+            "id": "D29",
+            "score": 0.738585352897644
+          },
+          {
+            "id": "D30",
+            "score": 0.7332140207290649
+          },
+          {
+            "id": "D23",
+            "score": 0.6892006397247314
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q12",
+        "query": "Webhook callback gets retried repeatedly after timeout",
+        "relevant": [
+          "D32"
+        ],
+        "results": [
+          {
+            "id": "D32",
+            "score": 0.7661640644073486
+          },
+          {
+            "id": "D31",
+            "score": 0.6987656354904175
+          },
+          {
+            "id": "D23",
+            "score": 0.6549537181854248
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q13",
+        "query": "Where do I find the receipt for accounting?",
+        "relevant": [
+          "D10"
+        ],
+        "results": [
+          {
+            "id": "D10",
+            "score": 0.7527906894683838
+          },
+          {
+            "id": "D35",
+            "score": 0.6601150035858154
+          },
+          {
+            "id": "D20",
+            "score": 0.6529732942581177
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q14",
+        "query": "My browser shows a stale version of the page",
+        "relevant": [
+          "D24",
+          "D23"
+        ],
+        "results": [
+          {
+            "id": "D24",
+            "score": 0.8080984354019165
+          },
+          {
+            "id": "D23",
+            "score": 0.8051625490188599
+          },
+          {
+            "id": "D22",
+            "score": 0.8038980960845947
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q15",
+        "query": "Change the local time shown on reports",
+        "relevant": [
+          "D33"
+        ],
+        "results": [
+          {
+            "id": "D33",
+            "score": 0.8229816555976868
+          },
+          {
+            "id": "D34",
+            "score": 0.6807096004486084
+          },
+          {
+            "id": "D22",
+            "score": 0.638022780418396
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q16",
+        "query": "Revoke a leaked secret used by an integration",
+        "relevant": [
+          "D28"
+        ],
+        "results": [
+          {
+            "id": "D28",
+            "score": 0.7694783210754395
+          },
+          {
+            "id": "D18",
+            "score": 0.6872963905334473
+          },
+          {
+            "id": "D27",
+            "score": 0.6556704044342041
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q17",
+        "type": "targeted_paraphrase",
+        "query": "There are two transactions for one order on my card statement",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D11",
+            "score": 0.7051892280578613
+          },
+          {
+            "id": "D12",
+            "score": 0.6546440124511719
+          },
+          {
+            "id": "D05",
+            "score": 0.6512969732284546
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 0.5
+      },
+      {
+        "id": "Q18",
+        "type": "targeted_paraphrase",
+        "query": "I think the same purchase was charged twice",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D12",
+            "score": 0.7472971081733704
+          },
+          {
+            "id": "D05",
+            "score": 0.6994479894638062
+          },
+          {
+            "id": "D11",
+            "score": 0.6864752173423767
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q19",
+        "type": "technical",
+        "query": "A duplicate payment authorization and settlement both appear",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D12",
+            "score": 0.7727968096733093
+          },
+          {
+            "id": "D05",
+            "score": 0.6570789813995361
+          },
+          {
+            "id": "D10",
+            "score": 0.6348394751548767
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q20",
+        "type": "targeted_paraphrase",
+        "query": "Let my coworker edit this file through a shared link",
+        "relevant": [
+          "D18"
+        ],
+        "results": [
+          {
+            "id": "D18",
+            "score": 0.7835086584091187
+          },
+          {
+            "id": "D15",
+            "score": 0.6655235290527344
+          },
+          {
+            "id": "D16",
+            "score": 0.648385226726532
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q21",
+        "type": "targeted_paraphrase",
+        "query": "How can I grant a teammate editor access to a document?",
+        "relevant": [
+          "D18",
+          "D14"
+        ],
+        "results": [
+          {
+            "id": "D13",
+            "score": 0.7518390417098999
+          },
+          {
+            "id": "D14",
+            "score": 0.6851521134376526
+          },
+          {
+            "id": "D18",
+            "score": 0.6842392683029175
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 0.5
+      },
+      {
+        "id": "Q22",
+        "type": "paraphrase",
+        "query": "Add a new employee to our workspace",
+        "relevant": [
+          "D14"
+        ],
+        "results": [
+          {
+            "id": "D13",
+            "score": 0.7873866558074951
+          },
+          {
+            "id": "D15",
+            "score": 0.7479866743087769
+          },
+          {
+            "id": "D35",
+            "score": 0.7455070614814758
+          }
+        ],
+        "hit_rate@3": 0.0,
+        "mrr@3": 0.0
+      },
+      {
+        "id": "Q23",
+        "type": "nearby_intent",
+        "query": "Change a workspace user's permissions from viewer to editor",
+        "relevant": [
+          "D15"
+        ],
+        "results": [
+          {
+            "id": "D15",
+            "score": 0.8358234167098999
+          },
+          {
+            "id": "D17",
+            "score": 0.736114501953125
+          },
+          {
+            "id": "D16",
+            "score": 0.7360599040985107
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q24",
+        "type": "technical",
+        "query": "My uploaded file exceeds the allowed size; what is the limit?",
+        "relevant": [
+          "D26",
+          "D25"
+        ],
+        "results": [
+          {
+            "id": "D25",
+            "score": 0.8706487417221069
+          },
+          {
+            "id": "D26",
+            "score": 0.7624615430831909
+          },
+          {
+            "id": "D24",
+            "score": 0.67352294921875
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q25",
+        "type": "paraphrase",
+        "query": "I deleted a document by mistake; can I restore it?",
+        "relevant": [
+          "D19"
+        ],
+        "results": [
+          {
+            "id": "D19",
+            "score": 0.770411491394043
+          },
+          {
+            "id": "D24",
+            "score": 0.7439374923706055
+          },
+          {
+            "id": "D18",
+            "score": 0.6990915536880493
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q26",
+        "type": "paraphrase",
+        "query": "I no longer have access to my company email but need my account",
+        "relevant": [
+          "D04"
+        ],
+        "results": [
+          {
+            "id": "D06",
+            "score": 0.7849897146224976
+          },
+          {
+            "id": "D04",
+            "score": 0.777774453163147
+          },
+          {
+            "id": "D35",
+            "score": 0.7439590692520142
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 0.5
+      },
+      {
+        "id": "Q27",
+        "type": "technical",
+        "query": "My API requests keep returning HTTP 429",
+        "relevant": [
+          "D29"
+        ],
+        "results": [
+          {
+            "id": "D29",
+            "score": 0.7595431804656982
+          },
+          {
+            "id": "D30",
+            "score": 0.7594761252403259
+          },
+          {
+            "id": "D23",
+            "score": 0.742171585559845
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q28",
+        "type": "nearby_intent",
+        "query": "Remove a former employee's access to the workspace",
+        "relevant": [
+          "D16"
+        ],
+        "results": [
+          {
+            "id": "D16",
+            "score": 0.864622950553894
+          },
+          {
+            "id": "D17",
+            "score": 0.7902620434761047
+          },
+          {
+            "id": "D15",
+            "score": 0.7765851020812988
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      }
+    ],
+    "Cross-encoder reranker": [
+      {
+        "id": "Q01",
+        "query": "How do I reset my forgotten password?",
+        "relevant": [
+          "D01"
+        ],
+        "results": [
+          {
+            "id": "D01",
+            "score": 10.189712524414062
+          },
+          {
+            "id": "D05",
+            "score": 3.1473278999328613
+          },
+          {
+            "id": "D02",
+            "score": -0.2582278549671173
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q02",
+        "query": "Where can I change my password without signing out?",
+        "relevant": [
+          "D02"
+        ],
+        "results": [
+          {
+            "id": "D02",
+            "score": 5.360515594482422
+          },
+          {
+            "id": "D01",
+            "score": -4.669753074645996
+          },
+          {
+            "id": "D05",
+            "score": -6.636047840118408
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q03",
+        "query": "Set up an authenticator app for sign in",
+        "relevant": [
+          "D03"
+        ],
+        "results": [
+          {
+            "id": "D03",
+            "score": 5.431875705718994
+          },
+          {
+            "id": "D31",
+            "score": -4.521306037902832
+          },
+          {
+            "id": "D02",
+            "score": -7.832854747772217
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q04",
+        "query": "I lost access to my old mailbox and cannot log in",
+        "relevant": [
+          "D04"
+        ],
+        "results": [
+          {
+            "id": "D04",
+            "score": 3.0549283027648926
+          },
+          {
+            "id": "D06",
+            "score": -4.703774929046631
+          },
+          {
+            "id": "D01",
+            "score": -9.61053466796875
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q05",
+        "query": "My account is locked after too many login attempts",
+        "relevant": [
+          "D05"
+        ],
+        "results": [
+          {
+            "id": "D05",
+            "score": 6.006155490875244
+          },
+          {
+            "id": "D01",
+            "score": -10.895858764648438
+          },
+          {
+            "id": "D04",
+            "score": -10.911201477050781
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q06",
+        "query": "Stop the plan from renewing next month",
+        "relevant": [
+          "D08"
+        ],
+        "results": [
+          {
+            "id": "D08",
+            "score": 3.2786905765533447
+          },
+          {
+            "id": "D11",
+            "score": -10.973645210266113
+          },
+          {
+            "id": "D09",
+            "score": -11.131897926330566
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q07",
+        "query": "I was billed twice for the same purchase",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D12",
+            "score": -8.553430557250977
+          },
+          {
+            "id": "D08",
+            "score": -10.450691223144531
+          },
+          {
+            "id": "D09",
+            "score": -10.554498672485352
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q08",
+        "query": "Give a colleague permission to edit a workspace file",
+        "relevant": [
+          "D18",
+          "D14"
+        ],
+        "results": [
+          {
+            "id": "D15",
+            "score": -2.200150489807129
+          },
+          {
+            "id": "D16",
+            "score": -6.229404449462891
+          },
+          {
+            "id": "D21",
+            "score": -6.8476762771606445
+          }
+        ],
+        "hit_rate@3": 0.0,
+        "mrr@3": 0.0
+      },
+      {
+        "id": "Q09",
+        "query": "Bring back a file I accidentally removed",
+        "relevant": [
+          "D19"
+        ],
+        "results": [
+          {
+            "id": "D19",
+            "score": -5.656642913818359
+          },
+          {
+            "id": "D16",
+            "score": -9.757148742675781
+          },
+          {
+            "id": "D24",
+            "score": -10.420400619506836
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q10",
+        "query": "What is the maximum payload size allowed for a document upload?",
+        "relevant": [
+          "D26",
+          "D25"
+        ],
+        "results": [
+          {
+            "id": "D26",
+            "score": 0.3162716031074524
+          },
+          {
+            "id": "D25",
+            "score": -2.306272506713867
+          },
+          {
+            "id": "D29",
+            "score": -10.939189910888672
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q11",
+        "query": "Why does my API call return HTTP 429?",
+        "relevant": [
+          "D29"
+        ],
+        "results": [
+          {
+            "id": "D29",
+            "score": 0.41875332593917847
+          },
+          {
+            "id": "D27",
+            "score": -5.565640449523926
+          },
+          {
+            "id": "D30",
+            "score": -8.47653579711914
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q12",
+        "query": "Webhook callback gets retried repeatedly after timeout",
+        "relevant": [
+          "D32"
+        ],
+        "results": [
+          {
+            "id": "D32",
+            "score": 3.382732391357422
+          },
+          {
+            "id": "D31",
+            "score": -8.66235637664795
+          },
+          {
+            "id": "D29",
+            "score": -10.39704704284668
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q13",
+        "query": "Where do I find the receipt for accounting?",
+        "relevant": [
+          "D10"
+        ],
+        "results": [
+          {
+            "id": "D04",
+            "score": -8.82839584350586
+          },
+          {
+            "id": "D10",
+            "score": -10.440637588500977
+          },
+          {
+            "id": "D09",
+            "score": -11.00165843963623
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 0.5
+      },
+      {
+        "id": "Q14",
+        "query": "My browser shows a stale version of the page",
+        "relevant": [
+          "D24",
+          "D23"
+        ],
+        "results": [
+          {
+            "id": "D24",
+            "score": 3.402599811553955
+          },
+          {
+            "id": "D22",
+            "score": -8.755218505859375
+          },
+          {
+            "id": "D23",
+            "score": -9.46408462524414
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q15",
+        "query": "Change the local time shown on reports",
+        "relevant": [
+          "D33"
+        ],
+        "results": [
+          {
+            "id": "D33",
+            "score": -0.9818075299263
+          },
+          {
+            "id": "D34",
+            "score": -11.113357543945312
+          },
+          {
+            "id": "D15",
+            "score": -11.18333625793457
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q16",
+        "query": "Revoke a leaked secret used by an integration",
+        "relevant": [
+          "D28"
+        ],
+        "results": [
+          {
+            "id": "D28",
+            "score": -2.953261613845825
+          },
+          {
+            "id": "D18",
+            "score": -6.995257377624512
+          },
+          {
+            "id": "D27",
+            "score": -10.646505355834961
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q17",
+        "type": "targeted_paraphrase",
+        "query": "There are two transactions for one order on my card statement",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D12",
+            "score": -10.446588516235352
+          },
+          {
+            "id": "D11",
+            "score": -10.9552001953125
+          },
+          {
+            "id": "D03",
+            "score": -11.076277732849121
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q18",
+        "type": "targeted_paraphrase",
+        "query": "I think the same purchase was charged twice",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D12",
+            "score": -2.978759765625
+          },
+          {
+            "id": "D09",
+            "score": -10.934374809265137
+          },
+          {
+            "id": "D02",
+            "score": -11.132478713989258
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q19",
+        "type": "technical",
+        "query": "A duplicate payment authorization and settlement both appear",
+        "relevant": [
+          "D12"
+        ],
+        "results": [
+          {
+            "id": "D12",
+            "score": 5.579238414764404
+          },
+          {
+            "id": "D09",
+            "score": -10.985438346862793
+          },
+          {
+            "id": "D30",
+            "score": -11.213911056518555
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q20",
+        "type": "targeted_paraphrase",
+        "query": "Let my coworker edit this file through a shared link",
+        "relevant": [
+          "D18"
+        ],
+        "results": [
+          {
+            "id": "D18",
+            "score": 1.2941266298294067
+          },
+          {
+            "id": "D15",
+            "score": -11.046355247497559
+          },
+          {
+            "id": "D21",
+            "score": -11.211652755737305
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q21",
+        "type": "targeted_paraphrase",
+        "query": "How can I grant a teammate editor access to a document?",
+        "relevant": [
+          "D18",
+          "D14"
+        ],
+        "results": [
+          {
+            "id": "D14",
+            "score": -3.2770261764526367
+          },
+          {
+            "id": "D18",
+            "score": -6.862992286682129
+          },
+          {
+            "id": "D13",
+            "score": -8.056922912597656
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q22",
+        "type": "paraphrase",
+        "query": "Add a new employee to our workspace",
+        "relevant": [
+          "D14"
+        ],
+        "results": [
+          {
+            "id": "D13",
+            "score": -1.8123276233673096
+          },
+          {
+            "id": "D17",
+            "score": -4.135538101196289
+          },
+          {
+            "id": "D15",
+            "score": -5.414991855621338
+          }
+        ],
+        "hit_rate@3": 0.0,
+        "mrr@3": 0.0
+      },
+      {
+        "id": "Q23",
+        "type": "nearby_intent",
+        "query": "Change a workspace user's permissions from viewer to editor",
+        "relevant": [
+          "D15"
+        ],
+        "results": [
+          {
+            "id": "D15",
+            "score": 4.768706321716309
+          },
+          {
+            "id": "D16",
+            "score": -3.4414730072021484
+          },
+          {
+            "id": "D17",
+            "score": -4.834142684936523
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q24",
+        "type": "technical",
+        "query": "My uploaded file exceeds the allowed size; what is the limit?",
+        "relevant": [
+          "D26",
+          "D25"
+        ],
+        "results": [
+          {
+            "id": "D25",
+            "score": 2.3540022373199463
+          },
+          {
+            "id": "D26",
+            "score": -1.079569935798645
+          },
+          {
+            "id": "D29",
+            "score": -6.516975402832031
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q25",
+        "type": "paraphrase",
+        "query": "I deleted a document by mistake; can I restore it?",
+        "relevant": [
+          "D19"
+        ],
+        "results": [
+          {
+            "id": "D19",
+            "score": 5.181649208068848
+          },
+          {
+            "id": "D24",
+            "score": -6.368275165557861
+          },
+          {
+            "id": "D04",
+            "score": -7.482826232910156
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q26",
+        "type": "paraphrase",
+        "query": "I no longer have access to my company email but need my account",
+        "relevant": [
+          "D04"
+        ],
+        "results": [
+          {
+            "id": "D04",
+            "score": 2.3494961261749268
+          },
+          {
+            "id": "D06",
+            "score": -4.165597438812256
+          },
+          {
+            "id": "D08",
+            "score": -8.637897491455078
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q27",
+        "type": "technical",
+        "query": "My API requests keep returning HTTP 429",
+        "relevant": [
+          "D29"
+        ],
+        "results": [
+          {
+            "id": "D29",
+            "score": 3.7153267860412598
+          },
+          {
+            "id": "D30",
+            "score": -5.7631306648254395
+          },
+          {
+            "id": "D04",
+            "score": -9.2233247756958
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      },
+      {
+        "id": "Q28",
+        "type": "nearby_intent",
+        "query": "Remove a former employee's access to the workspace",
+        "relevant": [
+          "D16"
+        ],
+        "results": [
+          {
+            "id": "D16",
+            "score": 2.4975571632385254
+          },
+          {
+            "id": "D19",
+            "score": -3.1812729835510254
+          },
+          {
+            "id": "D17",
+            "score": -3.9640140533447266
+          }
+        ],
+        "hit_rate@3": 1.0,
+        "mrr@3": 1.0
+      }
+    ]
+  },
+  "metadata": {
+    "document_count": 36,
+    "query_count": 28,
+    "query_files": [
+      "queries.jsonl",
+      "queries_extension.jsonl"
+    ],
+    "result_file": "results/followup_evaluation.json",
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "model_revision": "c9745ed1d9f207416be6d2e6f8de32d1f16199bf",
+    "comparison_models": [
+      "sentence-transformers/multi-qa-MiniLM-L6-dot-v1"
+    ],
+    "model_comparison_run": true,
+    "reranker_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "reranker_run": true,
+    "reranker_candidate_k": 10,
+    "chunking": "sentence-level; max score per parent FAQ",
+    "skipped_variants": [],
+    "improvement": "RRF, model comparison, sentence chunking, cross-encoder reranking, and intent aliases"
+  }
+}

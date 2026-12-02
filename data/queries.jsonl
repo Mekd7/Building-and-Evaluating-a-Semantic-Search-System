@@ -1,0 +1,16 @@
+{"id":"Q01","query":"How do I reset my forgotten password?","relevant":["D01"]}
+{"id":"Q02","query":"Where can I change my password without signing out?","relevant":["D02"]}
+{"id":"Q03","query":"Set up an authenticator app for sign in","relevant":["D03"]}
+{"id":"Q04","query":"I lost access to my old mailbox and cannot log in","relevant":["D04"]}
+{"id":"Q05","query":"My account is locked after too many login attempts","relevant":["D05"]}
+{"id":"Q06","query":"Stop the plan from renewing next month","relevant":["D08"]}
+{"id":"Q07","query":"I was billed twice for the same purchase","relevant":["D12"]}
+{"id":"Q08","query":"Give a colleague permission to edit a workspace file","relevant":["D18","D14"]}
+{"id":"Q09","query":"Bring back a file I accidentally removed","relevant":["D19"]}
+{"id":"Q10","query":"What is the maximum payload size allowed for a document upload?","relevant":["D26","D25"]}
+{"id":"Q11","query":"Why does my API call return HTTP 429?","relevant":["D29"]}
+{"id":"Q12","query":"Webhook callback gets retried repeatedly after timeout","relevant":["D32"]}
+{"id":"Q13","query":"Where do I find the receipt for accounting?","relevant":["D10"]}
+{"id":"Q14","query":"My browser shows a stale version of the page","relevant":["D24","D23"]}
+{"id":"Q15","query":"Change the local time shown on reports","relevant":["D33"]}
+{"id":"Q16","query":"Revoke a leaked secret used by an integration","relevant":["D28"]}

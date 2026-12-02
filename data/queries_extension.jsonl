@@ -1,0 +1,12 @@
+{"id":"Q17","type":"targeted_paraphrase","query":"There are two transactions for one order on my card statement","relevant":["D12"]}
+{"id":"Q18","type":"targeted_paraphrase","query":"I think the same purchase was charged twice","relevant":["D12"]}
+{"id":"Q19","type":"technical","query":"A duplicate payment authorization and settlement both appear","relevant":["D12"]}
+{"id":"Q20","type":"targeted_paraphrase","query":"Let my coworker edit this file through a shared link","relevant":["D18"]}
+{"id":"Q21","type":"targeted_paraphrase","query":"How can I grant a teammate editor access to a document?","relevant":["D18","D14"]}
+{"id":"Q22","type":"paraphrase","query":"Add a new employee to our workspace","relevant":["D14"]}
+{"id":"Q23","type":"nearby_intent","query":"Change a workspace user's permissions from viewer to editor","relevant":["D15"]}
+{"id":"Q24","type":"technical","query":"My uploaded file exceeds the allowed size; what is the limit?","relevant":["D26","D25"]}
+{"id":"Q25","type":"paraphrase","query":"I deleted a document by mistake; can I restore it?","relevant":["D19"]}
+{"id":"Q26","type":"paraphrase","query":"I no longer have access to my company email but need my account","relevant":["D04"]}
+{"id":"Q27","type":"technical","query":"My API requests keep returning HTTP 429","relevant":["D29"]}
+{"id":"Q28","type":"nearby_intent","query":"Remove a former employee's access to the workspace","relevant":["D16"]}

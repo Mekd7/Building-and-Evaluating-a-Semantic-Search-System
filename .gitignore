@@ -1,0 +1,6 @@
+.venv/
+.task-runtime/
+.task-cache/
+__pycache__/
+*.py[cod]
+
